@@ -18,32 +18,12 @@ hero:
   reassure: "Works with your existing accounting software"
   reassureAccent: "Reads. Never writes."
 
-# Auto-playing product tour in the hero. Each slide shows for 4.5 seconds.
-# `chapter` groups slides; the buttons above the screenshot jump to the first slide of each chapter.
-# Screenshots: /public/images/caliper/tour/ (demo company data).
-player:
-  title: "Meet Caliper: your financial command centre"
-  subtitle: "Demo company data, synced from the books"
-  badge: "Demo company"
-  chapters: ["Liquidity", "Revenue", "Expenses", "Profitability", "Ratios"]
-  slides:
-    - { chapter: "Liquidity", title: "Liquidity Tracker", sub: "Cash, receivables, payables, collections vs payments", image: "/images/caliper/tour/liquidity-tracker.webp" }
-    - { chapter: "Revenue", title: "Revenue Analysis", sub: "Revenue, receivables and customer mix", image: "/images/caliper/tour/revenue-analysis.webp" }
-    - { chapter: "Revenue", title: "Revenue Breakdown", sub: "Contribution by customer", image: "/images/caliper/tour/revenue-breakdown.webp" }
-    - { chapter: "Revenue", title: "Customer-wise Receivables", sub: "Ageing at a glance", image: "/images/caliper/tour/customer-receivables.webp" }
-    - { chapter: "Revenue", title: "MRR and Month-on-Month Revenue", sub: "Recurring revenue trend", image: "/images/caliper/tour/mrr-month-on-month.webp" }
-    - { chapter: "Revenue", title: "MRR – ARR", sub: "Drill-down by revenue stream", image: "/images/caliper/tour/mrr-arr.webp" }
-    - { chapter: "Revenue", title: "Month on Month Revenue", sub: "Detailed breakdown", image: "/images/caliper/tour/month-on-month-revenue.webp" }
-    - { chapter: "Expenses", title: "Expense Analysis", sub: "Expense and payable breakup", image: "/images/caliper/tour/expense-analysis.webp" }
-    - { chapter: "Expenses", title: "Expenses and Payments", sub: "Month-on-month comparison", image: "/images/caliper/tour/expenses-and-payments.webp" }
-    - { chapter: "Expenses", title: "Expense Breakdown", sub: "By cost centre and month", image: "/images/caliper/tour/expense-breakdown.webp" }
-    - { chapter: "Expenses", title: "Vendor-wise Payables", sub: "Ageing at a glance", image: "/images/caliper/tour/vendor-payables.webp" }
-    - { chapter: "Profitability", title: "Profitability Analysis", sub: "Summary and G/P analysis", image: "/images/caliper/tour/profitability-analysis.webp" }
-    - { chapter: "Profitability", title: "Profit & Loss", sub: "From sales to net profit", image: "/images/caliper/tour/profit-and-loss-flow.webp" }
-    - { chapter: "Profitability", title: "Profit & Loss", sub: "Month-by-month table", image: "/images/caliper/tour/profit-and-loss-table.webp" }
-    - { chapter: "Ratios", title: "Ratio Analysis", sub: "Liquidity, efficiency, working capital", image: "/images/caliper/tour/ratio-liquidity-efficiency.webp" }
-    - { chapter: "Ratios", title: "Ratio Analysis", sub: "Solvency, leverage and returns", image: "/images/caliper/tour/ratio-solvency-returns.webp" }
-    - { chapter: "Ratios", title: "Current Ratio", sub: "Trend and benchmarks", image: "/images/caliper/tour/current-ratio.webp" }
+# Product video in the hero. Plays only when the visitor clicks play; nothing downloads before that.
+# Video: /public/videos/. Poster (the still shown before play): /public/images/caliper/.
+video:
+  src: "/videos/caliper-demo.mp4"
+  poster: "/images/caliper/video-poster.webp"
+  label: "Caliper product walkthrough (2 min)"
 
 # Logos come from each company's own website or official page. Files in /public/images/customers/.
 # height: logo height in pixels. background: tile colour for logos made for a dark background.

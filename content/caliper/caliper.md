@@ -34,13 +34,32 @@ tour:
   eyebrow: "Product tour"
   title: "From financial data to decisions that matter"
   intro: "Your books. Your numbers, always current."
-  tabs:
-    - { title: "Liquidity Tracker", tagline: "Know where your cash is.", image: "/images/caliper/tour/liquidity-tracker.webp", alt: "Liquidity Tracker" }
-    - { title: "Revenue Analysis", tagline: "Know what drives your revenue.", image: "/images/caliper/tour/revenue-analysis.webp", alt: "Revenue Analysis" }
-    - { title: "Profitability Analysis", tagline: "Revenue is important. Profitability is critical.", image: "/images/caliper/tour/profit-and-loss-flow.webp", alt: "Profit and loss flow" }
-    - { title: "Expense Analysis", tagline: "Know where your money goes.", image: "/images/caliper/tour/expense-analysis.webp", alt: "Expense Analysis" }
-  badge: "Demo company"
-  caption: "Last synced at 11:08 am. The numbers move with the books."
+  # Auto-playing product tour. Each slide shows for 4.5 seconds.
+  # `chapter` groups slides; the buttons above the screenshot jump to the first slide of each chapter.
+  # Screenshots: /public/images/caliper/tour/ (demo company data).
+  player:
+    title: "Meet Caliper: your financial command centre"
+    subtitle: "Demo company data, synced from the books"
+    badge: "Demo company"
+    chapters: ["Liquidity", "Revenue", "Expenses", "Profitability", "Ratios"]
+    slides:
+      - { chapter: "Liquidity", title: "Liquidity Tracker", sub: "Cash, receivables, payables, collections vs payments", image: "/images/caliper/tour/liquidity-tracker.webp" }
+      - { chapter: "Revenue", title: "Revenue Analysis", sub: "Revenue, receivables and customer mix", image: "/images/caliper/tour/revenue-analysis.webp" }
+      - { chapter: "Revenue", title: "Revenue Breakdown", sub: "Contribution by customer", image: "/images/caliper/tour/revenue-breakdown.webp" }
+      - { chapter: "Revenue", title: "Customer-wise Receivables", sub: "Ageing at a glance", image: "/images/caliper/tour/customer-receivables.webp" }
+      - { chapter: "Revenue", title: "MRR and Month-on-Month Revenue", sub: "Recurring revenue trend", image: "/images/caliper/tour/mrr-month-on-month.webp" }
+      - { chapter: "Revenue", title: "MRR – ARR", sub: "Drill-down by revenue stream", image: "/images/caliper/tour/mrr-arr.webp" }
+      - { chapter: "Revenue", title: "Month on Month Revenue", sub: "Detailed breakdown", image: "/images/caliper/tour/month-on-month-revenue.webp" }
+      - { chapter: "Expenses", title: "Expense Analysis", sub: "Expense and payable breakup", image: "/images/caliper/tour/expense-analysis.webp" }
+      - { chapter: "Expenses", title: "Expenses and Payments", sub: "Month-on-month comparison", image: "/images/caliper/tour/expenses-and-payments.webp" }
+      - { chapter: "Expenses", title: "Expense Breakdown", sub: "By cost centre and month", image: "/images/caliper/tour/expense-breakdown.webp" }
+      - { chapter: "Expenses", title: "Vendor-wise Payables", sub: "Ageing at a glance", image: "/images/caliper/tour/vendor-payables.webp" }
+      - { chapter: "Profitability", title: "Profitability Analysis", sub: "Summary and G/P analysis", image: "/images/caliper/tour/profitability-analysis.webp" }
+      - { chapter: "Profitability", title: "Profit & Loss", sub: "From sales to net profit", image: "/images/caliper/tour/profit-and-loss-flow.webp" }
+      - { chapter: "Profitability", title: "Profit & Loss", sub: "Month-by-month table", image: "/images/caliper/tour/profit-and-loss-table.webp" }
+      - { chapter: "Ratios", title: "Ratio Analysis", sub: "Liquidity, efficiency, working capital", image: "/images/caliper/tour/ratio-liquidity-efficiency.webp" }
+      - { chapter: "Ratios", title: "Ratio Analysis", sub: "Solvency, leverage and returns", image: "/images/caliper/tour/ratio-solvency-returns.webp" }
+      - { chapter: "Ratios", title: "Current Ratio", sub: "Trend and benchmarks", image: "/images/caliper/tour/current-ratio.webp" }
   # Module list under the tour. badge: "beta" (green) or "soon" (amber).
   modules:
     - { name: "Liquidity Tracker" }

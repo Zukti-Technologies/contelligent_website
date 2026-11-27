@@ -7,7 +7,7 @@ type Slide = { chapter: string; title: string; sub: string; image: string };
 const HOLD = 4500; // ms each screenshot stays on screen
 
 /**
- * Auto-playing Caliper product tour in the home page hero.
+ * Auto-playing Caliper product tour on the Caliper page ("Product tour" section).
  * Pauses when off screen, when the tab is hidden, on the pause button, and by default for reduced-motion users.
  */
 export default function TourPlayer({ title, subtitle, badge, chapters, slides, logo }: {

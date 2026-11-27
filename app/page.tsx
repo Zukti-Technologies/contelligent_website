@@ -5,7 +5,7 @@ import { metaFrom } from "@/lib/seo";
 import { Cards, Head, Ticks } from "@/components/Blocks";
 import BrandLogo from "@/components/BrandLogo";
 import CtaBand from "@/components/CtaBand";
-import TourPlayer from "@/components/TourPlayer";
+import HeroVideo from "@/components/HeroVideo";
 import ServiceTabs from "@/components/ServiceTabs";
 import type { AccItem } from "@/components/Accordion";
 
@@ -14,7 +14,7 @@ export const metadata = metaFrom("home", "/");
 type Cta = { label: string; href: string };
 type Home = {
   hero: { titleAccent: string; title: string; lede: string; primaryCta: Cta; secondaryCta: Cta; reassure: string; reassureAccent: string };
-  player: { title: string; subtitle: string; badge: string; chapters: string[]; slides: { chapter: string; title: string; sub: string; image: string }[] };
+  video: { src: string; poster: string; label: string };
   customers: { title: string; logos: { name: string; logo: string; height?: number; background?: string }[] };
   whatWeDo: {
     eyebrow: string; title: string; intro: string;
@@ -46,7 +46,7 @@ export default function HomePage() {
           <Link className="btn btn-outline" href={d.hero.secondaryCta.href}>{d.hero.secondaryCta.label}</Link>
         </div>
         <p className="reassure">{d.hero.reassure}<i aria-hidden="true" /><span>{d.hero.reassureAccent}</span></p>
-        <TourPlayer {...d.player} logo={site.caliperLogo.fileDark} />
+        <HeroVideo {...d.video} />
       </div></section>
 
       <div className="logos" id="home-customers"><div className="wrap">

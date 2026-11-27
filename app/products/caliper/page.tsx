@@ -4,7 +4,7 @@ import { Glance, Head, Steps } from "@/components/Blocks";
 import BrandLogo from "@/components/BrandLogo";
 import SmartLink from "@/components/SmartLink";
 import CtaBand from "@/components/CtaBand";
-import TourTabs from "@/components/TourTabs";
+import TourPlayer from "@/components/TourPlayer";
 
 export const metadata = metaFrom("caliper/caliper", "/products/caliper/");
 
@@ -12,7 +12,7 @@ type Cta = { label: string; href: string };
 type Caliper = {
   hero: { crumb: string; title: string; lede: string; primaryCta: Cta; secondaryCta: Cta; reassure: string[]; glance: { label: string; value: string }[] };
   howItWorks: { eyebrow: string; title: string; intro: string; steps: { title: string; body: string }[] };
-  tour: { eyebrow: string; title: string; intro: string; tabs: { title: string; tagline: string; image: string; alt: string }[]; badge: string; caption: string; modules: { name: string; badge?: "beta" | "soon"; badgeLabel?: string }[] };
+  tour: { eyebrow: string; title: string; intro: string; player: { title: string; subtitle: string; badge: string; chapters: string[]; slides: { chapter: string; title: string; sub: string; image: string }[] }; modules: { name: string; badge?: "beta" | "soon"; badgeLabel?: string }[] };
   compare: { eyebrow: string; title: string; columns: { label: string; before: string; after: string }; rows: { label: string; before: string; after: string }[] };
   integrations: { eyebrow: string; title: string; intro: string; available: { label: string; name: string; points: string[] }; planned: { name: string; type: string }[]; disclaimer: string };
 };
@@ -46,7 +46,7 @@ export default function CaliperPage() {
 
       <section className="block alt" id="caliper-tour"><div className="wrap">
         <Head eyebrow={d.tour.eyebrow} title={d.tour.title} intro={d.tour.intro} />
-        <TourTabs tabs={d.tour.tabs} badge={d.tour.badge} caption={d.tour.caption} />
+        <TourPlayer {...d.tour.player} logo={site.caliperLogo.fileDark} />
         <div className="mods">
           {d.tour.modules.map((m) => <span key={m.name}>{m.name}{m.badge && <em className={m.badge}>{m.badgeLabel}</em>}</span>)}
         </div>
